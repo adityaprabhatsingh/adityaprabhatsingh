@@ -16,38 +16,36 @@ I am a Computer Science undergraduate specializing in Artificial Intelligence an
 
 ### Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,cpp,js,ts,java,sql](https://skillicons.dev/icons?i=python,cpp,js,ts,java,sql)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,java" />
+</p>
 
 ### AI / Machine Learning
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=tensorflow,sklearn](https://skillicons.dev/icons?i=tensorflow,sklearn)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn" />
+</p>
 
 **Libraries & Frameworks:** Pandas, NumPy, Matplotlib, OpenCV, LangChain, LangGraph, Pydantic
 
 ### Web Development & Backend
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,html,css](https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,html,css)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,html,css" />
+</p>
 
 ### Databases & Cloud
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mongodb,redis,azure](https://skillicons.dev/icons?i=postgres,mongodb,redis,azure)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,azure" />
+</p>
 
 **Additional Technologies:** Pinecone, ChromaDB, Azure AI Search
 
 ### Tools & Technologies
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,docker,vscode,postman,linux](https://skillicons.dev/icons?i=git,github,docker,vscode,postman,linux)" />
-\</p>
-
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman,linux" />
+</p>
 ---
 
 ## 🚀 Featured Projects
@@ -92,14 +90,18 @@ AI-powered video advertisement compliance analysis system.
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=adityaprabhatsingh&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=adityaprabhatsingh\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165"/>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=adityaprabhatsingh&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=adityaprabhatsingh\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/>
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=adityaprabhatsingh&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityaprabhatsingh&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=adityaprabhatsingh&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=adityaprabhatsingh\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=adityaprabhatsingh&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/adityaprabhatsingh" alt="GitHub Contribution Graph" width="100%" />
+</p>
 
 ---
 
@@ -113,14 +115,3 @@ AI-powered video advertisement compliance analysis system.
 
 ---
 
-## 🤝 Connect With Me
-
-\<p>   \<a href="[https://www.linkedin.com/in/aditya-prabhatsingh876240785/](https://www.linkedin.com/in/aditya-prabhatsingh876240785/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)"/>   \</a>   \<a href="mailto\:adityaprabhat63\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail)"/>   \</a> \</p>
-
----
-
-### 💭 My Philosophy
-
-> "Consistency is what transforms average into excellence."
-
-⭐ Always learning. Always building. Always improving.
