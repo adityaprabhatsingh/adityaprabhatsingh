@@ -99,11 +99,7 @@ AI-powered video advertisement compliance analysis system.
   <img src="https://streak-stats.demolab.com?user=adityaprabhatsingh&theme=tokyonight&hide_border=true" />
 </p>
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/adityaprabhatsingh" alt="GitHub Contribution Graph" width="100%" />
-</p>
 
----
 
 ## 🧩 Competitive Programming
 
